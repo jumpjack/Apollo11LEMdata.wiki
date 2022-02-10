@@ -1,4 +1,4 @@
-In january 2021 the [VirtualAGC](https://github.com/virtualagc/virtualagc) team discovered a precious, ancient document: the printing of telemetries sent by the onboard computer (Guidance Computer) of the Lunar Module 5 ("LGC", LM Guidance Computer), the descent stage of Apollo 11. Its title is ["Apollo 11 LM-5 computer words"](https://www.ibiblio.org/apollo/Documents/apollo_11_computer_words.pdf), and is made of 71 pages, structured as follows:
+In january 2022 the [VirtualAGC](https://github.com/virtualagc/virtualagc) team discovered a precious, ancient document: the printing of telemetries sent by the onboard computer (Guidance Computer) of the Lunar Module 5 ("LGC", LM Guidance Computer), the descent stage of Apollo 11. Its title is ["Apollo 11 LM-5 computer words"](https://www.ibiblio.org/apollo/Documents/apollo_11_computer_words.pdf), and is made of 71 pages, structured as follows:
 
 - 1-10: Registers (102:31:25 - 102:48:09)
 - 11: ALPHAR, ALPHAQ, CSMMASS, LMMASS  (102:45:01 - 102:46:45)
@@ -16,6 +16,6 @@ In january 2021 the [VirtualAGC](https://github.com/virtualagc/virtualagc) team 
 - 52-69: CDUX, CDUDX, CDUY, CDUDY, CDUZ, CDUDZ, RRCDUS, RRCDUT  (~102:30:00 - 102:45:48)
 - 70,71: Channels 30-33 (102:17:18.070 - 102:38:58.070)
 
-Following image shows the coverage of each group of telemetries: almost everyone covers the landing (vertical green bar), but telemetriese on page 14 and on page 46; pages 70-71 apparently contain same telemetries of pages 31-33 (channels 30-33):
+Following image shows the coverage of each group of telemetries: almost everyone covers the landing (vertical green bar), but telemetries on page 14 and on page 46; pages 70-71 apparently contain same telemetries of pages 31-33 (channels 30-33):
 
 ![](https://github.com/jumpjack/Apollo11LEMdata/blob/master/apollo-telemetries-coverage.png)
