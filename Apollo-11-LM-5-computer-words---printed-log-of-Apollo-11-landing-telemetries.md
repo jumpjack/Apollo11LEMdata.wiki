@@ -16,4 +16,6 @@ In january 2021 the [VirtualAGC](https://github.com/virtualagc/virtualagc) team 
 - 52-69: CDUX, CDUDX, CDUY, CDUDY, CDUZ, CDUDZ, RRCDUS, RRCDUT  (~102:30:00 - 102:45:48)
 - 70,71: Channels 30-33 (102:17:18.070 - 102:38:58.070)
 
+Following image shows the coverage of each group of telemetries: almost everyone covers the landing (vertical green bar), but telemetriese on page 14 and on page 46; pages 70-71 apparently contain same telemetries of pages 31-33 (channels 30-33):
+
 
