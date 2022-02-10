@@ -1,6 +1,6 @@
  List of available pages:
 
- - Registers
+ - [Registers](https://github.com/jumpjack/Apollo11LEMdata/wiki/Registers)
  - Verbs and Nouns
  - Programs
  - Channels
