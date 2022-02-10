@@ -18,4 +18,4 @@ In january 2021 the [VirtualAGC](https://github.com/virtualagc/virtualagc) team 
 
 Following image shows the coverage of each group of telemetries: almost everyone covers the landing (vertical green bar), but telemetriese on page 14 and on page 46; pages 70-71 apparently contain same telemetries of pages 31-33 (channels 30-33):
 
-
+![](https://github.com/jumpjack/Apollo11LEMdata/blob/master/apollo-telemetries-coverage.png)
