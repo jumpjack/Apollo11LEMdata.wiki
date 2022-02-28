@@ -23,44 +23,46 @@ In january 2022 the [VirtualAGC](https://github.com/virtualagc/virtualagc) team 
 
 # Alphabetical list (name/page)
 
-* ALPHAQ	11
-* ALPHAR	11
-* CADRFLSH 0	24
-* CDUDX	52
-* CDUDY	52
-* CDUDZ	52
-* CDUX	52
-* CDUXLRR  12
-* CDUY	12
-* CDUYLRR	12
-* CDUZ	12
-* CDUZLRR	12
-* CMDECA	14
-* CSMMASS	11
-* DAPBOOLS	49
-* DAPTAB+11d	46
-* DDPSTHR	14
-* DELTAH	15
-* FAILREG 0	24
-* IMODES30	46
-* IMODES33	46
-* LMMASS	11
-* LRRNG DP	12
-* LSPOSX	15
-* LSPOSY	15
-* LSPOSZ	15
-* LSVECX	15
-* LSVECY	15
-* LSVECZ	15
-* RADMODES	46
-* RRCDUS	52
-* RRCDUT	52
-* RSBBQ 0	24
-* TLAND	14
-* TLRRNG	12
-* TTF/8	15
-* TTOGO	14
-* VTHACCEL	14
+|ALPHAQ       |11 |
+|-------------|---|
+|ALPHAR       |11 |
+|CADRFLSH 0   |24 |
+|CDUDX        |52 |
+|CDUDY        |52 |
+|CDUDZ        |52 |
+|CDUX         |52 |
+|CDUXLRR  12  |   |
+|CDUY         |12 |
+|CDUYLRR      |12 |
+|CDUZ         |12 |
+|CDUZLRR      |12 |
+|CMDECA       |14 |
+|CSMMASS      |11 |
+|DAPBOOLS     |49 |
+|DAPTAB+11d   |46 |
+|DDPSTHR      |14 |
+|DELTAH       |15 |
+|FAILREG 0    |24 |
+|IMODES30     |46 |
+|IMODES33     |46 |
+|LMMASS       |11 |
+|LRRNG DP     |12 |
+|LSPOSX       |15 |
+|LSPOSY       |15 |
+|LSPOSZ       |15 |
+|LSVECX       |15 |
+|LSVECY       |15 |
+|LSVECZ       |15 |
+|RADMODES     |46 |
+|RRCDUS       |52 |
+|RRCDUT       |52 |
+|RSBBQ 0      |24 |
+|TLAND        |14 |
+|TLRRNG       |12 |
+|TTF/8        |15 |
+|TTOGO        |14 |
+|VTHACCEL     |14 |
+
 
 # Time coverage
 
@@ -71,6 +73,51 @@ Following image shows the coverage of each group of telemetries: almost everyone
 # Telemetries acronyms explanation
 
 [This repository](https://github.com/chrislgarry/Apollo-11) of AGC/LGC source code for just Apollo 11 mission can help finding descriptions fot each acronyms without providing too many false positive; for a deeper search in all sources of all version of AGC/LGC source code, [VirtualAGC](https://github.com/virtualagc/virtualagc)repository is a better resource.
+
+# Alphabetical list and description
+
+|Telemetry name|From page|Possible meaning                                                       |Description in paper                |
+|--------------|---------|-----------------------------------------------------------------------|------------------------------------|
+|ALPHAQ        |11       |                                                                       |Accel about z body axis             |
+|ALPHAR        |11       |                                                                       |Accel about Y body axis             |
+|CADRFLSH 0    |24       |                                                                       |Octal address                       |
+|CADRFLSH 1    |24       |                                                                       |Octal address                       |
+|CADRFLSH 2    |24       |                                                                       |Octal address                       |
+|CDUDX         |53       |Desired CDU-X                                                          |                                    |
+|CDUDY         |53       |Desired CDU-Y                                                          |                                    |
+|CDUDZ         |53       |Desired CDU-Z                                                          |                                    |
+|CDUX          |53       |CDU-X value                                                            |                                    |
+|CDUY          |12       |CDU-Y value                                                            |                                    |
+|CDUYLRR       |12       |CDU-Y at Landing Radar Range "RD"?                                     |Y CDU AT LR RNGE RD                 |
+|CDUZ          |12       |CDU-Z value                                                            |                                    |
+|CDUZLRR       |12       |CDU-Z at Landing Radar Range "RD"?                                     |Z CDU AT LR RNGE RD                 |
+|CMDECA        |15       |Throttle                                                               |Thrt. Output counter                |
+|CSMMASS       |11       |Mass of CSM                                                            |CSMMASS LGC estimat of CSM mass     |
+|DAPBOOLS      |49       |(see table)                                                            |                                    |
+|DAPTAB+11d    |46       |(see table)                                                            |                                    |
+|DDPSTHR       |15       |Descent Power System Thrust?                                           |DPS thrust                          |
+|DELTAH        |14       |Differennce beyween radar measured altitude and LGC calculate altitude |LR-LGC Altitude                     |
+|FAILREG 0     |24       |Alarm register 0                                                       |                                    |
+|IMODES30      |46       |(see table)                                                            |                                    |
+|IMODES33      |46       |(see table)                                                            |                                    |
+|LMMASS        |11       |Mass of Lunar Module                                                   |CSMMASS LGC estimat of LM mass      |
+|LRRNG DP      |12       |Landing Radar Range for Descent Propulsion?                            |D.P. LNDNG RADAR SLANT RANGE        |
+|LSPOSX        |14       |                                                                       |X comp. Landing sit stb mem coord   |
+|LSPOSY        |14       |                                                                       |Y comp. Landing sit stb mem coord   |
+|LSPOSZ        |14       |                                                                       |Z comp. Landing sit stb mem coord   |
+|LSVECX        |14       |X component of speed w.r.t. landing site?                              |X comp landing sit lunar coord      |
+|LSVECY        |14       |Y component of speed w.r.t. landing site?                              |Y comp landing sit lunar coord      |
+|LSVECZ        |14       |Z component of speed w.r.t. landing site?                              |Z comp landing sit lunar coord      |
+|RADMODES      |46       |(see table)                                                            |                                    |
+|RRCDUS        |53       |Rendevouz Radar Shaft CDU angle                                        |RR SHAFT CDU ANGLE                  |
+|RRCDUT        |53       |Rendevouz Radar Trunnion CDU angle                                     |RR TRUN CDU ANGLE                   |
+|RSBBQ 0       |24       |Calling address to restart routine                                     |Calling add to restart routine      |
+|RSBBQ 1       |24       |                                                                       |Q register content                  |
+|TLAND         |15       |Calculated future time of landing                                      |Time of landing                     |
+|TLRRNG        |12       |                                                                       |TM OF CDU'S FOR LR RANG READING, R12|
+|TTF/8         |14       |                                                                       |Time to phase end                   |
+|TTOGO         |15       |Time to ignition of descent engine (= to start of PDI)                 |Time to ign on engine cut off       |
+|VTHACCEL      |15       |                                                                       |Vehicle accel                       |
 
 
 # Additional resources
